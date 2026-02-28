@@ -1,0 +1,18 @@
+# Large training data
+train_data.bin
+
+# Model weights
+weights/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+env/
